@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/ChrisPJohnstone/git-open/compare/v1.2.0...v1.3.0) (2026-12-24)
+
+
+### Features
+
+* added nix flake ([#8](https://github.com/ChrisPJohnstone/git-open/issues/8)) ([5bfbc63](https://github.com/ChrisPJohnstone/git-open/commit/5bfbc630dfe5bc946d3588739ffa4396846f99d3))
+
 ## [1.2.0](https://github.com/ChrisPJohnstone/git-open/compare/v1.1.0...v1.2.0) (2026-11-19)
 
 
