@@ -27,5 +27,8 @@ go.work.sum
 # env file
 .env
 
+# Nix build output
+result
+
 # Binary
 git-open
